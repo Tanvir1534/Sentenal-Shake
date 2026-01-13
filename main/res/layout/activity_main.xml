@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0B0F0E">
+
+    <TextView
+        android:text="SENTINEL SHAKE"
+        android:textColor="#00FF9C"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/phoneInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Emergency Number"
+        android:inputType="phone"
+        android:textColor="#00FF9C"
+        android:textColorHint="#557C70"
+        android:backgroundTint="#00FF9C"
+        android:fontFamily="monospace" />
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SAVE NUMBER"
+        android:textColor="#0B0F0E"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#00FF9C"
+        android:fontFamily="monospace" />
+
+    <TextView
+        android:text="Shake phone to trigger emergency"
+        android:textColor="#557C70"
+        android:layout_marginTop="32dp"
+        android:fontFamily="monospace"
+        android:textSize="12sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
